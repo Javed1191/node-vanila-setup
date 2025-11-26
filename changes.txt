@@ -1,0 +1,51 @@
+14-07-2025
+OneDevApi
+=Login succesful
+{
+    "message": "OK",
+    "error": false,
+    "code": 200,
+    "results": {
+        "message": "Login successfully",
+        "data": {
+            "user": {
+                "_id": "6809ae726d654da235faa072",
+                "firstName": "Admin",
+                "email": "admin@onedev.com",
+                "mobileNumber": "23543252353",
+                "mVerified": false,
+                "eVerified": false,
+                "password": "$2a$10$W9uWLc4O/WVzv5o9/Y9L.OL/AcLHRP3ZJ97148rI/GIa1KZeRufEG",
+                "roleId": null,
+                "isActive": true,
+                "isDeleted": false,
+                "createdAt": "2025-04-24T03:22:26.873Z",
+                "updatedAt": "2025-04-24T03:22:26.873Z",
+                "__v": 0
+            },
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODA5YWU3MjZkNjU0ZGEyMzVmYWEwNzIiLCJyb2xlSWQiOm51bGwsImlhdCI6MTc1MjQ3NjU1OSwiZXhwIjoxNzUzMDgxMzU5fQ.wwCnCVEFAFLkMEHKgc0goNVVP5aGKcP08x8wXIH1EJg"
+        }
+    }
+}
+
+
+
+07 August 2025
+
+Running Api
+1)POST = http://localhost:3001/api/admin/media/category
+{
+  "category": "test5",
+  "categoryAr": "test5"
+}
+
+2)GET = http://localhost:3001/api/admin/media/category
+
+3)PATCH = http://localhost:3001/api/admin/media/category/6874db143b6dddcc8f7f21fd
+{
+  "category": "tested",
+  "categoryAr": "tested"
+}
+
+4)DELETE = http://localhost:3001/api/admin/media/category/6875f1b0bc7d341f7e187006
+
